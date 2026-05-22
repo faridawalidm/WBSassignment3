@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farida Walid | Portfolio Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home">Farida Walid</a>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="action-button compact" id="themeToggle" type="button">Switch Theme</button>
+    </header>
+
+    <main class="portfolio-shell">
+      <section class="hero-card" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio Website</p>
+          <h1>Business, technology, and data-driven problem solving.</h1>
+          <p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+          <p class="summary">
+            I am Farida Walid, a Business Administration student specializing in
+            Management of Information and Communication Technology. My interests
+            center on digital transformation, operations improvement, analytics,
+            and building client-focused solutions.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#projects">View Projects</a>
+            <a class="secondary-link" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <p class="eyebrow">About Me</p>
+          <ul class="profile-list">
+            <li><span>Phone</span><a href="tel:+201092430222">+20 109 243 0222</a></li>
+            <li>
+              <span>Email</span>
+              <a href="mailto:farida.walid@aucegypt.edu">farida.walid@aucegypt.edu</a>
+            </li>
+            <li><span>Location</span><strong>First Settlement, Cairo, Egypt</strong></li>
+            <li><span>Languages</span><strong>English, Arabic, French</strong></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section-card" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical and Professional Strengths</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="subcard">
+            <h3>Technical Skills</h3>
+            <ul class="tag-list" id="technicalSkillsList">
+              <li>Excel</li>
+              <li>SQL Basics</li>
+              <li>R</li>
+              <li>Python Fundamentals</li>
+              <li>Epicor ERP</li>
+              <li>Oracle OPERA</li>
+              <li>Figma</li>
+              <li>Microsoft Office</li>
+              <li>Qt</li>
+              <li>Burp Suite</li>
+            </ul>
+
+            <div class="skill-adder">
+              <label for="skillInput">Enter Skill</label>
+              <div class="skill-adder-row">
+                <input id="skillInput" type="text" placeholder="Python" />
+                <button id="addSkillButton" type="button">Add</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="subcard">
+            <h3>Core Strengths</h3>
+            <ul class="simple-list">
+              <li>Presentation and communication</li>
+              <li>Cross-functional collaboration</li>
+              <li>Structured problem solving</li>
+              <li>Strategic business thinking</li>
+              <li>Client relationship building</li>
+              <li>Adaptability and fast learning</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-card" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Experience and Featured Work</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-tag">Commercial Operations</p>
+            <h3>Orascom Services Reporting Support</h3>
+            <p>
+              Built data-driven reports for senior management covering sales,
+              collections, and bidding while supporting Oracle implementation
+              workflows.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <p class="project-tag">ERP and Consulting</p>
+            <h3>Index InfoTech ERP Exposure</h3>
+            <p>
+              Worked with technical sales documentation, client analysis, and
+              tailored proposals while learning Epicor ERP and business process
+              integration.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <p class="project-tag">Hospitality Analytics</p>
+            <h3>Sales and Database Improvement</h3>
+            <p>
+              Forecasted sales trends and built a property-specific database to
+              improve operational efficiency and guest service support.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-card api-card" id="api">
+        <div class="section-heading">
+          <p class="eyebrow">API Integration</p>
+          <h2>Motivational Quote Generator</h2>
+        </div>
+
+        <div class="quote-panel">
+          <p class="api-note">
+            This section uses a public quotes API and updates the page
+            dynamically with JavaScript.
+          </p>
+          <div class="quote-box">
+            <p id="quoteStatus" class="quote-status">Loading quote...</p>
+            <blockquote id="quoteText" class="quote-text"></blockquote>
+            <p id="quoteAuthor" class="quote-author"></p>
+          </div>
+          <button class="action-button" id="newQuoteButton" type="button">
+            New Quote
+          </button>
+        </div>
+      </section>
+
+      <section class="section-card" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Send a Message</h2>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-grid">
+            <label>
+              <span>Name</span>
+              <input id="name" name="name" type="text" placeholder="Your name" />
+            </label>
+            <label>
+              <span>Email</span>
+              <input id="email" name="email" type="email" placeholder="you@example.com" />
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Write your message here"
+            ></textarea>
+          </label>
+          <div class="form-actions">
+            <button class="submit-button" type="submit">Submit Message</button>
+            <p id="formStatus" class="form-status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
